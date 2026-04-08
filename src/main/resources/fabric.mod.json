@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "vanillavariety",
+	"version": "${version}",
+	"name": "Vanilla Variety",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/vanillavariety/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"zenypher.vanillavariety.VanillaVariety"
+		],
+		"client": [
+			"zenypher.vanillavariety.client.VanillaVarietyClient"
+		],
+		"fabric-datagen": [
+			"zenypher.vanillavariety.client.VanillaVarietyDataGenerator"
+		]
+	},
+	"mixins": [
+		"vanillavariety.mixins.json",
+		{
+			"config": "vanillavariety.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.6",
+		"minecraft": "~26.1.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

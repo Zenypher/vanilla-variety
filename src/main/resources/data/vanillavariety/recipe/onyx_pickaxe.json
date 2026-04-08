@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "o": "vanillavariety:onyx",
+    "s": "minecraft:stick"
+  },
+  "pattern": [
+    "ooo",
+    " s ",
+    " s "
+  ],
+  "result": {
+    "id": "vanillavariety:onyx_pickaxe"
+  }
+}
