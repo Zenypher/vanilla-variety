@@ -5,10 +5,14 @@
   "item.vanillavariety.jade": "Jade",
   "item.vanillavariety.moonstone": "Moonstone",
   "item.vanillavariety.sapphire": "Sapphire",
+  "item.vanillavariety.raw_silver": "Raw Silver",
+  "item.vanillavariety.silver_ingot": "Silver Ingot",
+  "item.vanillavariety.silver_nugget": "Silver Nugget",
 
   "item.vanillavariety.onyx_pickaxe": "Onyx Pickaxe",
 
   "item.vanillavariety.fireflies_in_a_bottle": "Fireflies in a Bottle",
 
-  "creativeTab.vanillavariety.items": "Gems and Ingots"
+  "creativeTab.vanillavariety.items": "Gems and Ingots",
+  "creativeTab.vanillavariety.tools": "Tools"
 }

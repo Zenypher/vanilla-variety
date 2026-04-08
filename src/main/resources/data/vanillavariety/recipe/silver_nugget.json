@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "vanillavariety:silver_ingot"
+  ],
+  "result": {
+    "count": 9,
+    "id": "vanillavariety:silver_nugget"
+  }
+}

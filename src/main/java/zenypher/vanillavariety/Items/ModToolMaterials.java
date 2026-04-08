@@ -12,7 +12,7 @@ public class ModToolMaterials {
     public static final TagKey<Item> REPAIRS_ONYX_ARMOR = TagKey.create(BuiltInRegistries.ITEM.key(), Identifier.fromNamespaceAndPath(VanillaVariety.MOD_ID, "repairs_onyx_armor"));
 
     public static final ToolMaterial ONYX_TOOL_MATERIAL = new ToolMaterial(
-            BlockTags.INCORRECT_FOR_WOODEN_TOOL,
+            BlockTags.INCORRECT_FOR_DIAMOND_TOOL,
             512,
             8.0f,
             1.5f,
